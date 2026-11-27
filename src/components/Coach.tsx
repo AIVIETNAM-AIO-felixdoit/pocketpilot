@@ -86,7 +86,7 @@ export function Coach({ aiReady }: { aiReady: boolean }) {
       <Card className="flex min-h-0 flex-1 flex-col !p-0">
         <div className="min-h-0 flex-1 space-y-4 overflow-y-auto p-5">
           {!aiReady ? (
-            <Empty title="The coach needs an API key on the server">Set ANTHROPIC_API_KEY to enable chat. Dashboard, simulator and goals work offline.</Empty>
+            <Empty title="The coach needs an API key on the server">Set OPENROUTER_API_KEY to enable chat. Dashboard, simulator and goals work offline.</Empty>
           ) : messages.length === 0 ? (
             <div className="flex h-full flex-col items-center justify-center gap-5 text-center">
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-accent-soft text-accent">
