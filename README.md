@@ -2,7 +2,7 @@
 
 > Paste your bank SMS or snap a receipt. PocketPilot tracks your spending, forecasts the month, finds where money leaks, and coaches you toward your goals. No bank login, no account.
 
-**Live demo:** https://pocketpilot-delta.vercel.app · **Demo video:** _add your video link here_
+**Live demo:** https://pocketpilot-delta.vercel.app · **Demo video:** https://youtu.be/SUfw4zr_4mY
 
 Built for the **Creators AI Winter Challenge** (open theme · Fintech / Productivity).
 
